@@ -1,0 +1,3 @@
+schema_version,batch_id,settlement_id,reference,channel,currency,amount_minor
+1,CSV-CASH-1117,SE-CASH-1065,PX-787509,Cash,CRD,60919
+1,CSV-CASH-1117,SE-1042A,PX-787210,BNPL,CRD,124000
