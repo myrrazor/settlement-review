@@ -1,6 +1,7 @@
 {
   "name": "settlement-review",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "description": "Synthetic checkout-to-settlement reconciliation workspace",
